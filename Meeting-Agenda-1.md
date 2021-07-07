@@ -1,6 +1,6 @@
 <h1 align="center"><b><i><u>Meeting Agenda 1</b></i></u></h1>
  
-Date/Location: 30-07-2021, Google Meet.
+Date/Location: 30-06-2021, Google Meet.
  
 ### Information Updates/Reminders:
 * We are going to create the account Git, Trello, and Slack.
