@@ -1,7 +1,7 @@
 <h1 align="center"><b><i><u>Meeting Minutes 1</b></i></u></h1>
  
 Date/Location: 30-06-2021, Google Meet. <br>
-Attendees: Nazmul Haque(NH), Sadia Anjum Lamia(SA), Sakik Al Sajid(SS), Md Nazmul Hasan(MH). <br>
+Attendees: Nazmul Haque(NH), Sadia Anjum Lamia(SL), Sakik Al Sajid(S1), Md Nazmul Hasan(MH). <br>
 Start Time: 9:05 pm. <br>
 End Time: 9:30 pm. <br>
  
@@ -24,12 +24,12 @@ End Time: 9:30 pm. <br>
   </tr>
   <tr>
     <td align="center">Action-1</td>
-    <td align="center">SS,NH</td>
+    <td align="center">S1,NH</td>
     <td align="center">03-07-2021</td>
   </tr>
   <tr>
     <td align="center">Action-2</td>
-    <td align="center">SA,MH</td>
+    <td align="center">SL,MH</td>
     <td align="center">03-07-2021</td>
   </tr>
   <tr>
@@ -39,7 +39,7 @@ End Time: 9:30 pm. <br>
   </tr>
  <tr>
     <td align="center">Action-4</td>
-    <td align="center">SS</td>
+    <td align="center">S1</td>
     <td align="center">03-07-2021</td>
   </tr>
  <tr>
