@@ -1,0 +1,23 @@
+# **JSDoc**<br>
+## What is JSDoc?<br>
+JSDoc is a documentation generator that is used for the Javascript language, we can compare it with Javadoc (JAVA) or PHPDocumentor (PHP) among others, JSDoc what it does is analyze all the Javascript code and automatically generates a static page (HTML) with All the documentation. JSDoc is easy to integrate with any IDE or Code Editor.<br><br>
+
+## **Installation of JSDoc**
+To use JSDoc you need to download and install it. This can be done by means of a NodeJs packet driver called NPM, by executing the following command in the terminal.<br><br>
+**npm install -g jsdoc**<br><br>
+When we execute the previous command, we perform the installation of JSDoc globally (-g), in case it is necessary to install it locally (that is, in a specific project) it must be saved in its respective package.json, to do this we execute the following command.<br><br>
+
+## **Installation process:**<br><br>
+Follow the steps to install jsdoc given below in the link.
+
+
+[**How to install JSDoc?**](https://www.npmjs.com/package/jsdoc)<br><br>
+
+Using of JsDoc
+Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from javascript source codes using “JSDoc” documentation tool (Link Given):<br><br>
+
+[**How To Use JSDoc !!**](https://www.youtube.com/watch?v=Nqv6UkTROak&t=556s&ab_channel=dcode)<br><br>
+
+## **Source Code Documentation Example**
+
+
