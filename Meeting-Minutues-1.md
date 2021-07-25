@@ -24,17 +24,17 @@ End Time: 9:30 pm. <br>
   </tr>
   <tr>
     <td align="center">Action-1</td>
-    <td align="center">SS,NM</td>
+    <td align="center">SS,NH</td>
     <td align="center">03-07-2021</td>
   </tr>
   <tr>
     <td align="center">Action-2</td>
-    <td align="center">SA,NH</td>
+    <td align="center">SA,MH</td>
     <td align="center">03-07-2021</td>
   </tr>
   <tr>
     <td align="center">Action-3</td>
-    <td align="center">NM</td>
+    <td align="center">NH</td>
     <td align="center">03-07-2021</td>
   </tr>
  <tr>
@@ -44,7 +44,7 @@ End Time: 9:30 pm. <br>
   </tr>
  <tr>
     <td align="center">Action-5</td>
-    <td align="center">NM</td>
+    <td align="center">NH</td>
     <td align="center">03-07-2021</td>
   </tr>
  
