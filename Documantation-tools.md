@@ -13,11 +13,16 @@ Follow the steps to install jsdoc given below in the link.
 
 [**How to install JSDoc?**](https://www.npmjs.com/package/jsdoc)<br><br>
 
+
 Using of JsDoc
 Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from javascript source codes using “JSDoc” documentation tool (Link Given):<br><br>
 
 [**How To Use JSDoc !!**](https://www.youtube.com/watch?v=Nqv6UkTROak&t=556s&ab_channel=dcode)<br><br>
 
-## **Source Code Documentation Example**
+## **Source Code Documentation Example**<br><br>
+![1](https://user-images.githubusercontent.com/70425896/126913112-abfb2119-dece-4b02-8719-d3fc7fee4219.png)<br><br>
+## **HTML Document**<br><br>
+![2](https://user-images.githubusercontent.com/70425896/126913196-fbeef388-6e86-4f45-97d2-1db1941f622f.png)
+
 
 
