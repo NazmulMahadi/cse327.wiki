@@ -11,5 +11,5 @@ Date/Location: 11-july-2021 at 10:00 pm in Google Meet.
 * Decision about the documentation tools that the team will use in the project.
  
 ### General Items:
-* Allocate two team members to check coding standards. They should come up with at-least 2 coding standards.
+* Allocate two team members to check coding standards.
 * Allocate two team members to check documentation tools.They should come up with at-least 1/2 tools (with brief summary of the usage, advantages and disadvantages) for source code-level documentation.
