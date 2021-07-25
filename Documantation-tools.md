@@ -9,6 +9,7 @@ JSDoc is a documentation generator that is used for the Javascript language, we 
 To use JSDoc you need to download and install it. This can be done by means of a NodeJs packet driver called NPM, by executing the following command in the terminal.<br><br>
 **npm install -g jsdoc**<br><br>
 When we execute the previous command, we perform the installation of JSDoc globally (-g), in case it is necessary to install it locally (that is, in a specific project) it must be saved in its respective package.json, to do this we execute the following command.<br><br>
+**npm install --save-dev jsdoc**<br><br>
 
 ## **Installation process:**<br><br>
 Follow the steps to install jsdoc given below in the link.
