@@ -70,6 +70,13 @@ General rules for simple statements:<br>
 
 Always end a simple statement with a semicolon.
 
+## **Spaces Around Operators**
+Always put spaces around operators ( = + - * / ), and after commas:<br><br>
+
+Examples:<br>
+let x = y + z;<br>
+const myArray = ["Volvo", "Saab", "Fiat"];
+
 
 
 
