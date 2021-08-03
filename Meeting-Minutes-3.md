@@ -13,7 +13,7 @@ End Time: 10:40 pm. <br>
 ### Actions:
 1. Create Use Case Diagram
 2. Create Database Schema
-3. create User Interface Design 
+3. Create User Interface Design 
 4. Use Case Diagram in HTML (HTML file)
 5. Database Schema in (HTML file)
 6. User Interface Design in (HTML file)
