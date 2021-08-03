@@ -1,6 +1,6 @@
 <h1 align="center"><b><i><u>Meeting Minutes 3</b></i></u></h1>
  
-Date/Location: 04-08-2021, Google Meet. <br>
+Date/Location: 30-07-2021, Google Meet. <br>
 Attendees: Nazmul Haque(NH), Sadia Anjum Lamia(SL), Sakik Al Sajid(S1), Md Nazmul Hasan(MH). <br>
 Start Time: 10:05 pm. <br>
 End Time: 10:40 pm. <br>
