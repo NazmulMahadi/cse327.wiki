@@ -12,11 +12,13 @@ End Time: 10:40 pm. <br>
  
 ### Actions:
 1. Create Use Case Diagram
-2. Create Database Schema
-3. Create User Interface Design 
-4. Use Case Diagram in HTML (HTML file)
-5. Database Schema in (HTML file)
-6. User Interface Design in (HTML file)
+2. Create Extended Use Case Diagram.
+3. Create Database Schema
+4. Create User Interface Design 
+5. Use Case Diagram in HTML (HTML file)
+6. Extended Use Case Diagram in HTML (HTML file)
+7. Database Schema in (HTML file)
+8. User Interface Design in (HTML file)
 
 
 <table>
@@ -32,17 +34,17 @@ End Time: 10:40 pm. <br>
   </tr>
   <tr>
     <td align="center">Action-2</td>
-    <td align="center">NH</td>
+    <td align="center">MH</td>
     <td align="center">4-08-2021</td>
   </tr>
   <tr>
     <td align="center">Action-3</td>
-    <td align="center">SL</td>
+    <td align="center">NH</td>
     <td align="center">4-08-2021</td>
   </tr>
  <tr>
     <td align="center">Action-4</td>
-    <td align="center">NH</td>
+    <td align="center">SL</td>
     <td align="center">4-08-2021</td>
   </tr>
  <tr>
@@ -52,10 +54,20 @@ End Time: 10:40 pm. <br>
   </tr>
  <tr>
     <td align="center">Action-6</td>
-    <td align="center">SL</td>
+    <td align="center">MH</td>
     <td align="center">4-08-2021</td>
   </tr>
 
+<tr>
+    <td align="center">Action-7</td>
+    <td align="center">NH</td>
+    <td align="center">4-08-2021</td>
+  </tr>
+<tr>
+    <td align="center">Action-8</td>
+    <td align="center">SL</td>
+    <td align="center">4-08-2021</td>
+  </tr>
 </tr>
     
  
