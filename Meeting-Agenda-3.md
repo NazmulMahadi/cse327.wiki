@@ -12,6 +12,7 @@ Date/Location: 29-july-2021 at 9:00 pm in Google Meet.
 * Decision about the User Interface Design that the team will use in the project.
  
 ### General Items:
-* Allocate one team member to User Interface Design
+* Allocate one team member to User Interface Design 
 * Allocate one team member to do Database Schema.
 * Allocate two team members to do Use Case Diagram.
+* Allocate one team member to do Extended Use Case Diagram.
