@@ -9,9 +9,8 @@
                   listOfBooks.
 
 ##  **Constant Name**
-•	Constant name will follow uppercase with underscores between separated words.<br><br>
-         Example:  PI, <br>
-         CONSTANT_VELOCITY
+•	Constant name will follow pascal case <br><br>
+         Example:  SomeVar
 
 ## **Method Name:**
 Method name should in camelCase.<br><br>
